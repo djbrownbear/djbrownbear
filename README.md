@@ -24,13 +24,6 @@ Python · R · Jupyter
 
 * [Vaultwarden](https://github.com/dani-garcia/vaultwarden) (Rust Bitwarden-compatible server): [merged PR #2746](https://github.com/dani-garcia/vaultwarden/pull/2746)
 
-<details>
-  <summary>Earlier projects</summary>
-  <br>
-
-* [Re-reddit](https://re-reddit-opal.vercel.app): Reddit clone. TypeScript, Next.js, Chakra UI, Firebase.
-</details>
-
 ### 🚀 GitHub Stats
 
 <img src="https://raw.githubusercontent.com/djbrownbear/djbrownbear/output/profile/stats.svg" alt="Aaron Brown's GitHub stats">
